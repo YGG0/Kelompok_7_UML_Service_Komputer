@@ -1,0 +1,56 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="usecase" name="Use Case Diagram">
+    <mxGraphModel dx="1400" dy="980" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="boundary" value="Sistem Informasi Service Komputer" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#fcfcfd;strokeColor=#333333;fontStyle=1;fontSize=17;spacingTop=6;" vertex="1" parent="1"><mxGeometry x="255" y="15" width="880" height="945" as="geometry"/></mxCell>
+        <mxCell id="uc_cek_status" value="Cek Status&lt;br&gt;Service" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="427" y="70" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_riwayat" value="Lihat Riwayat&lt;br&gt;Service" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="432" y="160" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_konfirmasi" value="Konfirmasi&lt;br&gt;Estimasi Biaya" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="397" y="250" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_penerimaan" value="Input Penerimaan&lt;br&gt;Service" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="415" y="340" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_data_pelanggan" value="Kelola Data&lt;br&gt;Pelanggan" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="428" y="425" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_login" value="Login" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="657" y="510" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_tentukan" value="Tentukan&lt;br&gt;Teknisi" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="428" y="595" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_data_sparepart" value="Kelola Data&lt;br&gt;Sparepart" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="415" y="680" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_pembayaran" value="Proses&lt;br&gt;Pembayaran" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="393" y="765" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_klaim" value="Proses Klaim&lt;br&gt;Garansi" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="363" y="850" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_tanda_terima" value="Cetak Tanda&lt;br&gt;Terima" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="657" y="340" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_nota" value="Cetak Nota" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="657" y="765" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_tugas" value="Lihat Daftar&lt;br&gt;Tugas Service" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="912" y="80" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_diagnosa" value="Input Diagnosa &amp;&lt;br&gt;Estimasi Biaya" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="912" y="160" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_pakai_sparepart" value="Input Penggunaan&lt;br&gt;Sparepart" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="912" y="240" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_update_status" value="Update Status&lt;br&gt;Service" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="912" y="320" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_data_pengguna" value="Kelola Data&lt;br&gt;Pengguna" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="912" y="740" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_laporan" value="Lihat Laporan" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="912" y="850" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="uc_cetak_laporan" value="Cetak Laporan" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef4fb;strokeColor=#2f4f7f;fontSize=13;" vertex="1" parent="1"><mxGeometry x="657" y="850" width="176" height="60" as="geometry"/></mxCell>
+        <mxCell id="act_pelanggan" value="Pelanggan" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="115" y="148" width="30" height="78" as="geometry"/></mxCell>
+        <mxCell id="act_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="115" y="498" width="30" height="78" as="geometry"/></mxCell>
+        <mxCell id="act_teknisi" value="Teknisi" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1275" y="258" width="30" height="78" as="geometry"/></mxCell>
+        <mxCell id="act_pemilik" value="Pemilik" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=14;" vertex="1" parent="1"><mxGeometry x="1275" y="778" width="30" height="78" as="geometry"/></mxCell>
+        <mxCell id="e1" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_pelanggan" target="uc_cek_status"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_pelanggan" target="uc_riwayat"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_pelanggan" target="uc_konfirmasi"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_login"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_konfirmasi"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_penerimaan"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_data_pelanggan"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_tentukan"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_data_sparepart"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_pembayaran"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_admin" target="uc_klaim"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_teknisi" target="uc_login"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_teknisi" target="uc_tugas"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_teknisi" target="uc_diagnosa"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e15" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_teknisi" target="uc_pakai_sparepart"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e16" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_teknisi" target="uc_update_status"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e17" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_pemilik" target="uc_login"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e18" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_pemilik" target="uc_data_pengguna"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e19" style="endArrow=none;html=1;strokeColor=#333333;" edge="1" parent="1" source="act_pemilik" target="uc_laporan"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e20" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_penerimaan" target="uc_tanda_terima"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e21" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_pembayaran" target="uc_nota"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e22" value="«extend»" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#333333;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_cetak_laporan" target="uc_laporan"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

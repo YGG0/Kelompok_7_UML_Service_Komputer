@@ -9,7 +9,7 @@ Tugas Besar UML: perancangan **Sistem Informasi Service Komputer**.
 | 1   | Rezha Achmad Muharam | 2406081 |
 | 2   | Aprilia Fauziah      | 2406090 |
 | 3   |    | 2406121 |
-| 4   | Ina Amelia Cantika   | 24060122 |
+| 4   | Ina Amelia Cantika   | 2406122 |
 
 ## Struktur Folder
 

@@ -7,9 +7,9 @@ Tugas Besar UML: perancangan **Sistem Informasi Service Komputer**.
 | No  | Nama                 | NIM     |
 | --- | -------------------- | ------- |
 | 1   | Rezha Achmad Muharam | 2406081 |
-| 2   | Faujan Alamsyah      | 2406121 |
-| 3   | Ina Amelia Cantika   | 2406122 |
-| 4   | Aprilia Fauziah      | 2406090 |
+| 2   |       | 2406121 |
+| 3   |    | 2406122 |
+| 4   |       | 2406090 |
 
 ## Struktur Folder
 
